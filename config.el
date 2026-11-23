@@ -254,6 +254,8 @@
   (claude-code-mode))
 
 (setq claude-code-terminal-backend 'vterm)
+(setq claude-code-program-switches '("--model" "opus"))
+(setq claude-code--auto-mode-enabled t)
 
 
 ;; Set the title of the window based on the project we're in.
@@ -281,3 +283,10 @@
 (add-hook 'org-mode-hook #'auto-fill-mode)
 
 (setq doom-theme 'doom-henna)
+
+(after! agent-shell-markdown
+  (custom-set-faces!
+    '(agent-shell-markdown-table-zebra
+      :inherit agent-shell-markdown-table
+      :background "#2b333c"
+      :foreground "#f8f8f0")))
