@@ -199,3 +199,9 @@ Then you can run SPC d d and enter the name of the template.
 | SPC TAB TAB     | Show workspaces          |
 | SPC TAB 0       | Switch to workspace 1    |
 | SPC TAB d       | Remove current workspace |
+
+## Processes
+
+| Key Combination    | Description                               |
+|--------------------|-------------------------------------------|
+| M-x list-processes | List running processes (e.g. claude etc.) |
