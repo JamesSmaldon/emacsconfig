@@ -290,3 +290,12 @@
       :inherit agent-shell-markdown-table
       :background "#2b333c"
       :foreground "#f8f8f0")))
+
+;; Doom's treemacs module sets `treemacs-is-never-other-window' to t, which
+;; makes windmove (and so evil's C-w h/j/k/l) skip the treemacs window.
+(after! treemacs
+  (setq treemacs-is-never-other-window nil))
+
+(auto-save-visited-mode 1)
+(setq auto-save-visited-interval 5)
+(global-auto-revert-mode 1)
